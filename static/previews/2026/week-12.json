@@ -1,0 +1,204 @@
+{
+  "leagueId": "1389689189200592896",
+  "leagueName": "Fantasy Foosball Year 8",
+  "season": 2026,
+  "week": 12,
+  "throughWeek": 11,
+  "generatedAt": "2026-11-24T23:56:40.609Z",
+  "model": "gpt-5.6-luna",
+  "title": "Fantasy Foosball Weekly: Year 8, 2026, Week 12",
+  "subtitle": "With six playoff spots available, the modeled postseason picture ranges from locked in to barely alive.",
+  "playoffModel": {
+    "simulations": 8000,
+    "playoffTeams": 6,
+    "description": "Seeded Monte Carlo estimate using current record, scoring strength and remaining Sleeper schedule."
+  },
+  "matchups": [
+    {
+      "matchupId": 2,
+      "teamA": {
+        "manager": "Payton",
+        "teamName": "I ♥️ Big Tet-Tees",
+        "rank": 3,
+        "record": "8-3",
+        "pointsFor": 1448.78,
+        "pointsPerGame": 131.71,
+        "playoffOdds": 100,
+        "playoffOddsWithWin": 100,
+        "playoffOddsWithLoss": 100,
+        "playoffOddsSwing": 0,
+        "leagueLore": "Two-time champion (2020, 2021)."
+      },
+      "teamB": {
+        "manager": "Andy",
+        "teamName": "Long dong silvers",
+        "rank": 2,
+        "record": "9-2",
+        "pointsFor": 1256.42,
+        "pointsPerGame": 114.22,
+        "playoffOdds": 100,
+        "playoffOddsWithWin": 100,
+        "playoffOddsWithLoss": 100,
+        "playoffOddsSwing": 0,
+        "leagueLore": ""
+      },
+      "headline": "A heavyweight meeting with no modeled playoff risk",
+      "paragraph": "Payton’s I ♥️ Big Tet-Tees enters ranked third at 8-3, while Andy’s Long dong silvers is second at 9-2. Both teams have a 100% modeled playoff chance, and the model keeps each at 100% whether it wins or loses, making the playoff stakes effectively unchanged. Payton’s team leads the league in points per game at 131.71, while Andy’s has 1,256.42 total points. The matchup still pairs two top-ranked records, with Payton bringing two championships from 2020 and 2021."
+    },
+    {
+      "matchupId": 5,
+      "teamA": {
+        "manager": "Kane",
+        "teamName": "Blueballs",
+        "rank": 4,
+        "record": "7-4",
+        "pointsFor": 1310.4,
+        "pointsPerGame": 119.13,
+        "playoffOdds": 99.7,
+        "playoffOddsWithWin": 100,
+        "playoffOddsWithLoss": 99.2,
+        "playoffOddsSwing": 0.8,
+        "leagueLore": ""
+      },
+      "teamB": {
+        "manager": "Brae",
+        "teamName": "Ogles Outlaws",
+        "rank": 12,
+        "record": "2-9",
+        "pointsFor": 1182.86,
+        "pointsPerGame": 107.53,
+        "playoffOdds": 0,
+        "playoffOddsWithWin": 0,
+        "playoffOddsWithLoss": 0,
+        "playoffOddsSwing": 0,
+        "leagueLore": ""
+      },
+      "headline": "Blueballs can turn near-certainty into certainty",
+      "paragraph": "Kane’s Blueballs, ranked fourth at 7-4, carries a 99.7% modeled playoff chance into its meeting with Brae’s Ogles Outlaws, ranked 12th at 2-9. A Blueballs win lifts that estimate to 100%, while a loss lowers it only to 99.2%, an 0.8-point swing. Brae’s team remains at a 0% modeled playoff chance in every listed outcome. Kane’s team also holds the higher scoring rate, averaging 119.13 points per game compared with Ogles Outlaws’ 107.53."
+    },
+    {
+      "matchupId": 3,
+      "teamA": {
+        "manager": "Kade",
+        "teamName": "CheesusJesus",
+        "rank": 9,
+        "record": "4-7",
+        "pointsFor": 1165.84,
+        "pointsPerGame": 105.99,
+        "playoffOdds": 2.6,
+        "playoffOddsWithWin": 4.7,
+        "playoffOddsWithLoss": 0,
+        "playoffOddsSwing": 4.7,
+        "leagueLore": ""
+      },
+      "teamB": {
+        "manager": "Cooper",
+        "teamName": "Jack MeHoff",
+        "rank": 10,
+        "record": "4-7",
+        "pointsFor": 1113.92,
+        "pointsPerGame": 101.27,
+        "playoffOdds": 2,
+        "playoffOddsWithWin": 4.4,
+        "playoffOddsWithLoss": 0,
+        "playoffOddsSwing": 4.4,
+        "leagueLore": "2022 champion."
+      },
+      "headline": "A narrow playoff path runs through this 4-7 matchup",
+      "paragraph": "Kade’s CheesusJesus and Cooper’s Jack MeHoff are both 4-7, ranked ninth and 10th, respectively. The model gives Kade a 2.6% playoff chance and Cooper a 2% chance entering Week 12. A win raises those estimates to 4.7% and 4.4%, while a loss leaves each at 0%; the modeled swings are 4.7 and 4.4 percentage points. CheesusJesus leads in total points and scoring average, while Jack MeHoff carries Cooper’s 2022 championship lore."
+    },
+    {
+      "matchupId": 6,
+      "teamA": {
+        "manager": "Parker",
+        "teamName": "My BallDak hurts",
+        "rank": 6,
+        "record": "5-6",
+        "pointsFor": 1331.44,
+        "pointsPerGame": 121.04,
+        "playoffOdds": 70.4,
+        "playoffOddsWithWin": 85.2,
+        "playoffOddsWithLoss": 49,
+        "playoffOddsSwing": 36.2,
+        "leagueLore": "2019 inaugural champion. League Public Enemy. Nickname: King of Dogshit Trades."
+      },
+      "teamB": {
+        "manager": "CJ",
+        "teamName": "cjbroadway23",
+        "rank": 8,
+        "record": "4-7",
+        "pointsFor": 1254.3,
+        "pointsPerGame": 114.03,
+        "playoffOdds": 11.4,
+        "playoffOddsWithWin": 27.5,
+        "playoffOddsWithLoss": 0.3,
+        "playoffOddsSwing": 27.2,
+        "leagueLore": ""
+      },
+      "headline": "Parker-CJ clash carries one of Week 12’s biggest swings",
+      "paragraph": "Parker’s My BallDak hurts is sixth at 5-6, with a 70.4% modeled playoff chance, while CJ’s cjbroadway23 is eighth at 4-7 and 11.4%. A Parker win lifts the estimate to 85.2%; a loss drops it to 49%, a 36.2-point swing. CJ’s team rises to 27.5% with a win but falls to 0.3% with a loss, a 27.2-point swing. Parker’s team averages 121.04 points per game, versus CJ’s 114.03."
+    },
+    {
+      "matchupId": 4,
+      "teamA": {
+        "manager": "Joey",
+        "teamName": "Off Constantly",
+        "rank": 7,
+        "record": "5-6",
+        "pointsFor": 1194.38,
+        "pointsPerGame": 108.58,
+        "playoffOdds": 14.6,
+        "playoffOddsWithWin": 33.9,
+        "playoffOddsWithLoss": 9.4,
+        "playoffOddsSwing": 24.5,
+        "leagueLore": "2024 champion."
+      },
+      "teamB": {
+        "manager": "Evan",
+        "teamName": "Bonnie Blue 42",
+        "rank": 1,
+        "record": "9-2",
+        "pointsFor": 1468.74,
+        "pointsPerGame": 133.52,
+        "playoffOdds": 100,
+        "playoffOddsWithWin": 100,
+        "playoffOddsWithLoss": 100,
+        "playoffOddsSwing": 0,
+        "leagueLore": "2023 champion."
+      },
+      "headline": "A playoff-push test against the unbeaten model favorite",
+      "paragraph": "Joey’s Off Constantly is ranked seventh at 5-6, with a 14.6% modeled playoff chance, and faces Evan’s first-ranked Bonnie Blue 42 at 9-2. Evan’s team is modeled at 100% in the current state and remains at 100% with either result. Joey’s estimate climbs to 33.9% with a win but falls to 9.4% with a loss, a 24.5-point swing. The matchup also features championship lore from Joey’s 2024 title and Evan’s 2023 championship."
+    },
+    {
+      "matchupId": 1,
+      "teamA": {
+        "manager": "Alex",
+        "teamName": "I love big TD’s",
+        "rank": 5,
+        "record": "6-5",
+        "pointsFor": 1399.94,
+        "pointsPerGame": 127.27,
+        "playoffOdds": 99.3,
+        "playoffOddsWithWin": 100,
+        "playoffOddsWithLoss": 96.1,
+        "playoffOddsSwing": 3.9,
+        "leagueLore": "2025 champion."
+      },
+      "teamB": {
+        "manager": "Kohlt",
+        "teamName": "kohlt",
+        "rank": 11,
+        "record": "3-8",
+        "pointsFor": 1072.62,
+        "pointsPerGame": 97.51,
+        "playoffOdds": 0,
+        "playoffOddsWithWin": 0,
+        "playoffOddsWithLoss": 0,
+        "playoffOddsSwing": 0,
+        "leagueLore": ""
+      },
+      "headline": "Alex is nearly secured while Kohlt seeks a zero-percent reset",
+      "paragraph": "Alex’s I love big TD’s sits fifth at 6-5 with a 99.3% modeled playoff chance, facing Kohlt’s 11th-ranked team at 3-8. Alex’s estimate reaches 100% with a win and remains 96.1% with a loss, a 3.9-point swing. Kohlt’s modeled playoff chance is 0% before the matchup and stays 0% under either listed outcome. Alex’s team averages 127.27 points per game and owns 1,399.94 total points, while Kohlt’s averages 97.51."
+    }
+  ]
+}

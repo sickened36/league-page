@@ -1,0 +1,909 @@
+{
+  "leagueId": "1389689189200592896",
+  "leagueName": "Fantasy Foosball Year 8",
+  "season": 2026,
+  "week": 11,
+  "generatedAt": "2026-11-24T23:56:30.539Z",
+  "model": "gpt-5.6-luna",
+  "title": "Fantasy Foosball Year 8, 2026, Week 11 Recap",
+  "subtitle": "Evan detonates the scoreboard while Payton survives the week’s tightest test",
+  "leagueLead": "Week 11 belonged to Evan, whose Bonnie Blue 42 erupted for 162.38 points—the league’s high score—and stretched its record to 9-2 while remaining No. 1 with 1,468.74 points for. CeeDee Lamb led the charge with 30.2 points, joined by Travis Kelce at 25.4, Emmett Johnson at 24.3 and Fernando Mendoza at 22.88. Evan also delivered the week’s biggest blowout, beating CJ 162.38-95.84, a 66.54-point demolition. Payton had the narrowest win, edging Alex 101.86-98 for Game of the Week honors, despite leaving Jonah Coleman’s 34.9 points on the bench. Andy stayed level with Evan at 9-2, ranking second with 1,256.42 points for. Kane also posted a comfortable victory, while Brae handed Parker the low score of the week: 69.66. The middle and lower portions of the table remain busy, with Alex at 6-5 and Parker and Joey at 5-6. At the bottom, Brae sits 2-9, while Kohlt is 3-8 and CJ, Kade and Cooper are all 4-7.",
+  "closing": "Week 11 leaves Evan and Andy tied at 9-2 in the record column, with Payton next at 8-3 and Kane at 7-4. Evan owns the week’s high score and biggest win, while Payton takes the narrow victory and the bench-regret crown thanks to Jonah Coleman’s 34.9 points. The next slate will bring another chance for the contenders to separate themselves and for the crowded middle to make noise. For now, Bonnie Blue 42 has the loudest scoreboard in the room.",
+  "awards": {
+    "highScore": {
+      "rosterId": 7,
+      "manager": "Evan",
+      "teamName": "Bonnie Blue 42",
+      "score": 162.38,
+      "topStarters": [
+        {
+          "id": "6786",
+          "name": "CeeDee Lamb",
+          "points": 30.2
+        },
+        {
+          "id": "1466",
+          "name": "Travis Kelce",
+          "points": 25.4
+        },
+        {
+          "id": "13337",
+          "name": "Emmett Johnson",
+          "points": 24.3
+        },
+        {
+          "id": "13269",
+          "name": "Fernando Mendoza",
+          "points": 22.88
+        }
+      ],
+      "topBench": [
+        {
+          "id": "11632",
+          "name": "Malik Nabers",
+          "points": 18.5
+        },
+        {
+          "id": "5947",
+          "name": "Jakobi Meyers",
+          "points": 12.5
+        }
+      ]
+    },
+    "lowScore": {
+      "rosterId": 5,
+      "manager": "Parker",
+      "teamName": "My BallDak hurts",
+      "score": 69.66,
+      "topStarters": [
+        {
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "points": 24.96
+        },
+        {
+          "id": "8210",
+          "name": "Chig Okonkwo",
+          "points": 10.6
+        },
+        {
+          "id": "12507",
+          "name": "Omarion Hampton",
+          "points": 10.3
+        },
+        {
+          "id": "7021",
+          "name": "Rico Dowdle",
+          "points": 7.4
+        }
+      ],
+      "topBench": [
+        {
+          "id": "8183",
+          "name": "Brock Purdy",
+          "points": 22.2
+        },
+        {
+          "id": "12533",
+          "name": "Jacory Croskey-Merritt",
+          "points": 15.7
+        }
+      ]
+    },
+    "gameOfWeek": {
+      "matchupId": 1,
+      "teamA": {
+        "rosterId": 1,
+        "manager": "Payton",
+        "teamName": "I ♥️ Big Tet-Tees",
+        "score": 101.86,
+        "topStarters": [
+          {
+            "id": "8138",
+            "name": "James Cook III",
+            "points": 17.2
+          },
+          {
+            "id": "11566",
+            "name": "Jayden Daniels",
+            "points": 17.06
+          },
+          {
+            "id": "4034",
+            "name": "Christian McCaffrey",
+            "points": 14.2
+          },
+          {
+            "id": "6801",
+            "name": "Tee Higgins",
+            "points": 12.3
+          }
+        ],
+        "topBench": [
+          {
+            "id": "13345",
+            "name": "Jonah Coleman",
+            "points": 34.9
+          },
+          {
+            "id": "12526",
+            "name": "Tetairoa McMillan",
+            "points": 19.1
+          }
+        ]
+      },
+      "teamB": {
+        "rosterId": 10,
+        "manager": "Alex",
+        "teamName": "I love big TD’s",
+        "score": 98,
+        "topStarters": [
+          {
+            "id": "6770",
+            "name": "Joe Burrow",
+            "points": 19.9
+          },
+          {
+            "id": "4217",
+            "name": "George Kittle",
+            "points": 18.4
+          },
+          {
+            "id": "7042",
+            "name": "Tyler Bass",
+            "points": 17
+          },
+          {
+            "id": "7547",
+            "name": "Amon-Ra St. Brown",
+            "points": 14.7
+          }
+        ],
+        "topBench": [
+          {
+            "id": "11635",
+            "name": "Ladd McConkey",
+            "points": 20.7
+          },
+          {
+            "id": "12545",
+            "name": "Tyler Shough",
+            "points": 15.28
+          }
+        ]
+      },
+      "tied": false,
+      "winner": "Payton",
+      "loser": "Alex",
+      "margin": 3.86
+    },
+    "biggestBlowout": {
+      "matchupId": 5,
+      "teamA": {
+        "rosterId": 7,
+        "manager": "Evan",
+        "teamName": "Bonnie Blue 42",
+        "score": 162.38,
+        "topStarters": [
+          {
+            "id": "6786",
+            "name": "CeeDee Lamb",
+            "points": 30.2
+          },
+          {
+            "id": "1466",
+            "name": "Travis Kelce",
+            "points": 25.4
+          },
+          {
+            "id": "13337",
+            "name": "Emmett Johnson",
+            "points": 24.3
+          },
+          {
+            "id": "13269",
+            "name": "Fernando Mendoza",
+            "points": 22.88
+          }
+        ],
+        "topBench": [
+          {
+            "id": "11632",
+            "name": "Malik Nabers",
+            "points": 18.5
+          },
+          {
+            "id": "5947",
+            "name": "Jakobi Meyers",
+            "points": 12.5
+          }
+        ]
+      },
+      "teamB": {
+        "rosterId": 11,
+        "manager": "CJ",
+        "teamName": "cjbroadway23",
+        "score": 95.84,
+        "topStarters": [
+          {
+            "id": "9221",
+            "name": "Jahmyr Gibbs",
+            "points": 27.8
+          },
+          {
+            "id": "11560",
+            "name": "Caleb Williams",
+            "points": 15.34
+          },
+          {
+            "id": "4199",
+            "name": "Aaron Jones Sr.",
+            "points": 11.3
+          },
+          {
+            "id": "7525",
+            "name": "DeVonta Smith",
+            "points": 9.1
+          }
+        ],
+        "topBench": [
+          {
+            "id": "3163",
+            "name": "Jared Goff",
+            "points": 20.36
+          },
+          {
+            "id": "2505",
+            "name": "Darren Waller",
+            "points": 7.2
+          }
+        ]
+      },
+      "tied": false,
+      "winner": "Evan",
+      "loser": "CJ",
+      "margin": 66.54
+    },
+    "benchRegret": {
+      "manager": "Payton",
+      "teamName": "I ♥️ Big Tet-Tees",
+      "id": "13345",
+      "name": "Jonah Coleman",
+      "points": 34.9
+    }
+  },
+  "standings": [
+    {
+      "rank": 1,
+      "manager": "Evan",
+      "wins": 9,
+      "losses": 2,
+      "ties": 0,
+      "pointsFor": 1468.74
+    },
+    {
+      "rank": 2,
+      "manager": "Andy",
+      "wins": 9,
+      "losses": 2,
+      "ties": 0,
+      "pointsFor": 1256.42
+    },
+    {
+      "rank": 3,
+      "manager": "Payton",
+      "wins": 8,
+      "losses": 3,
+      "ties": 0,
+      "pointsFor": 1448.78
+    },
+    {
+      "rank": 4,
+      "manager": "Kane",
+      "wins": 7,
+      "losses": 4,
+      "ties": 0,
+      "pointsFor": 1310.4
+    },
+    {
+      "rank": 5,
+      "manager": "Alex",
+      "wins": 6,
+      "losses": 5,
+      "ties": 0,
+      "pointsFor": 1399.94
+    },
+    {
+      "rank": 6,
+      "manager": "Parker",
+      "wins": 5,
+      "losses": 6,
+      "ties": 0,
+      "pointsFor": 1331.44
+    },
+    {
+      "rank": 7,
+      "manager": "Joey",
+      "wins": 5,
+      "losses": 6,
+      "ties": 0,
+      "pointsFor": 1194.38
+    },
+    {
+      "rank": 8,
+      "manager": "CJ",
+      "wins": 4,
+      "losses": 7,
+      "ties": 0,
+      "pointsFor": 1254.3
+    },
+    {
+      "rank": 9,
+      "manager": "Kade",
+      "wins": 4,
+      "losses": 7,
+      "ties": 0,
+      "pointsFor": 1165.84
+    },
+    {
+      "rank": 10,
+      "manager": "Cooper",
+      "wins": 4,
+      "losses": 7,
+      "ties": 0,
+      "pointsFor": 1113.92
+    },
+    {
+      "rank": 11,
+      "manager": "Kohlt",
+      "wins": 3,
+      "losses": 8,
+      "ties": 0,
+      "pointsFor": 1072.62
+    },
+    {
+      "rank": 12,
+      "manager": "Brae",
+      "wins": 2,
+      "losses": 9,
+      "ties": 0,
+      "pointsFor": 1182.86
+    }
+  ],
+  "matchups": [
+    {
+      "matchupId": 1,
+      "teamA": {
+        "rosterId": 1,
+        "manager": "Payton",
+        "teamName": "I ♥️ Big Tet-Tees",
+        "score": 101.86,
+        "topStarters": [
+          {
+            "id": "8138",
+            "name": "James Cook III",
+            "points": 17.2
+          },
+          {
+            "id": "11566",
+            "name": "Jayden Daniels",
+            "points": 17.06
+          },
+          {
+            "id": "4034",
+            "name": "Christian McCaffrey",
+            "points": 14.2
+          },
+          {
+            "id": "6801",
+            "name": "Tee Higgins",
+            "points": 12.3
+          }
+        ],
+        "topBench": [
+          {
+            "id": "13345",
+            "name": "Jonah Coleman",
+            "points": 34.9
+          },
+          {
+            "id": "12526",
+            "name": "Tetairoa McMillan",
+            "points": 19.1
+          }
+        ]
+      },
+      "teamB": {
+        "rosterId": 10,
+        "manager": "Alex",
+        "teamName": "I love big TD’s",
+        "score": 98,
+        "topStarters": [
+          {
+            "id": "6770",
+            "name": "Joe Burrow",
+            "points": 19.9
+          },
+          {
+            "id": "4217",
+            "name": "George Kittle",
+            "points": 18.4
+          },
+          {
+            "id": "7042",
+            "name": "Tyler Bass",
+            "points": 17
+          },
+          {
+            "id": "7547",
+            "name": "Amon-Ra St. Brown",
+            "points": 14.7
+          }
+        ],
+        "topBench": [
+          {
+            "id": "11635",
+            "name": "Ladd McConkey",
+            "points": 20.7
+          },
+          {
+            "id": "12545",
+            "name": "Tyler Shough",
+            "points": 15.28
+          }
+        ]
+      },
+      "tied": false,
+      "winner": "Payton",
+      "loser": "Alex",
+      "margin": 3.86,
+      "headline": "Payton Holds Off Alex in a 3.86-Point Nail-Biter",
+      "story": "Payton’s I ♥️ Big Tet-Tees earned the week’s Game of the Week distinction by defeating Alex’s I love big TD’s, 101.86-98. The 3.86-point margin was the smallest result on the slate, giving the two-time champion another memorable entry in the league ledger while Alex, the 2025 champion, came up just short.\n\nJames Cook III and Jayden Daniels led Payton’s starters with 17.2 and 17.06 points, respectively. Christian McCaffrey added 14.2, while Tee Higgins supplied 12.3. Alex received 19.9 from Joe Burrow, 18.4 from George Kittle, 17 from Tyler Bass and 14.7 from Amon-Ra St. Brown. The most conspicuous number, however, came from Payton’s bench: Jonah Coleman scored 34.9 points, with Tetairoa McMillan adding 19.1. Payton got the win, but Coleman made sure the bench-regret conversation had plenty of material."
+    },
+    {
+      "matchupId": 3,
+      "teamA": {
+        "rosterId": 2,
+        "manager": "Andy",
+        "teamName": "Long dong silvers",
+        "score": 124.58,
+        "topStarters": [
+          {
+            "id": "7594",
+            "name": "Chuba Hubbard",
+            "points": 26
+          },
+          {
+            "id": "8144",
+            "name": "Chris Olave",
+            "points": 19.2
+          },
+          {
+            "id": "9997",
+            "name": "Zay Flowers",
+            "points": 16.4
+          },
+          {
+            "id": "CHI",
+            "name": "Chicago Bears",
+            "points": 16
+          }
+        ],
+        "topBench": [
+          {
+            "id": "4881",
+            "name": "Lamar Jackson",
+            "points": 0
+          },
+          {
+            "id": "7553",
+            "name": "Kyle Pitts Sr.",
+            "points": 0
+          }
+        ]
+      },
+      "teamB": {
+        "rosterId": 6,
+        "manager": "Joey",
+        "teamName": "Off Constantly",
+        "score": 79.76,
+        "topStarters": [
+          {
+            "id": "8148",
+            "name": "Jameson Williams",
+            "points": 19.3
+          },
+          {
+            "id": "9228",
+            "name": "Bryce Young",
+            "points": 16.96
+          },
+          {
+            "id": "10229",
+            "name": "Rashee Rice",
+            "points": 11.3
+          },
+          {
+            "id": "7600",
+            "name": "Pat Freiermuth",
+            "points": 9
+          }
+        ],
+        "topBench": [
+          {
+            "id": "1373",
+            "name": "Geno Smith",
+            "points": 19.44
+          },
+          {
+            "id": "11834",
+            "name": "Devaughn Vele",
+            "points": 14.6
+          }
+        ]
+      },
+      "tied": false,
+      "winner": "Andy",
+      "loser": "Joey",
+      "margin": 44.82,
+      "headline": "Andy’s Silver Rush Leaves Joey Out Constantly",
+      "story": "Andy’s Long dong silvers dispatched Joey’s Off Constantly, 124.58-79.76, winning by 44.82 points. Andy’s victory reinforced his No. 2 standing at 9-2, while Joey moved to 5-6. The result was decisive without requiring any embellishment: Andy simply posted the larger number in a matchup that never became particularly mysterious.\n\nChuba Hubbard powered Andy with 26 points, followed by Chris Olave’s 19.2, Zay Flowers’ 16.4 and the Chicago Bears defense’s 16. Joey’s best listed starter was Jameson Williams at 19.3, with Bryce Young contributing 16.96, Rashee Rice 11.3 and Pat Freiermuth 9. Andy’s bench included Lamar Jackson and Kyle Pitts Sr., both at 0 points. Joey, the 2024 champion, did get 19.44 from Geno Smith and 14.6 from Devaughn Vele on the bench, but the scoreboard belonged firmly to Andy."
+    },
+    {
+      "matchupId": 4,
+      "teamA": {
+        "rosterId": 3,
+        "manager": "Kane",
+        "teamName": "Blueballs",
+        "score": 118.96,
+        "topStarters": [
+          {
+            "id": "9758",
+            "name": "C.J. Stroud",
+            "points": 21.46
+          },
+          {
+            "id": "3198",
+            "name": "Derrick Henry",
+            "points": 19.1
+          },
+          {
+            "id": "9487",
+            "name": "Parker Washington",
+            "points": 18.3
+          },
+          {
+            "id": "8130",
+            "name": "Trey McBride",
+            "points": 14.8
+          }
+        ],
+        "topBench": [
+          {
+            "id": "11576",
+            "name": "Braelon Allen",
+            "points": 9.4
+          },
+          {
+            "id": "11610",
+            "name": "Malik Washington",
+            "points": 7.1
+          }
+        ]
+      },
+      "teamB": {
+        "rosterId": 4,
+        "manager": "Kade",
+        "teamName": "CheesusJesus",
+        "score": 91.32,
+        "topStarters": [
+          {
+            "id": "12522",
+            "name": "Cam Ward",
+            "points": 22.22
+          },
+          {
+            "id": "5995",
+            "name": "Justice Hill",
+            "points": 17.6
+          },
+          {
+            "id": "SF",
+            "name": "San Francisco 49ers",
+            "points": 15
+          },
+          {
+            "id": "11533",
+            "name": "Brandon Aubrey",
+            "points": 10
+          }
+        ],
+        "topBench": [
+          {
+            "id": "12509",
+            "name": "Tre' Harris",
+            "points": 4.8
+          },
+          {
+            "id": "5012",
+            "name": "Mark Andrews",
+            "points": 3.4
+          }
+        ]
+      },
+      "tied": false,
+      "winner": "Kane",
+      "loser": "Kade",
+      "margin": 27.64,
+      "headline": "Kane’s Blueballs Roll Past Kade",
+      "story": "Kane’s Blueballs defeated Kade’s CheesusJesus, 118.96-91.32, by 27.64 points. The victory moved Kane to 7-4 and fourth place, while Kade fell to 4-7. It was a clean, substantial win built around several strong listed starters rather than a single overwhelming performance.\n\nC.J. Stroud led Kane with 21.46 points, while Derrick Henry scored 19.1 and Parker Washington added 18.3. Trey McBride contributed 14.8. Kade got 22.22 points from Cam Ward and 17.6 from Justice Hill, with the San Francisco 49ers defense scoring 15 and Brandon Aubrey adding 10. Kane’s listed bench leaders were Braelon Allen at 9.4 and Malik Washington at 7.1. Kade’s bench did not provide a spark, with Tre’ Harris at 4.8 and Mark Andrews at 3.4. Blueballs, in this instance, proved more than a colorful name; Kane’s lineup delivered the clearer punch."
+    },
+    {
+      "matchupId": 6,
+      "teamA": {
+        "rosterId": 5,
+        "manager": "Parker",
+        "teamName": "My BallDak hurts",
+        "score": 69.66,
+        "topStarters": [
+          {
+            "id": "4046",
+            "name": "Patrick Mahomes",
+            "points": 24.96
+          },
+          {
+            "id": "8210",
+            "name": "Chig Okonkwo",
+            "points": 10.6
+          },
+          {
+            "id": "12507",
+            "name": "Omarion Hampton",
+            "points": 10.3
+          },
+          {
+            "id": "7021",
+            "name": "Rico Dowdle",
+            "points": 7.4
+          }
+        ],
+        "topBench": [
+          {
+            "id": "8183",
+            "name": "Brock Purdy",
+            "points": 22.2
+          },
+          {
+            "id": "12533",
+            "name": "Jacory Croskey-Merritt",
+            "points": 15.7
+          }
+        ]
+      },
+      "teamB": {
+        "rosterId": 9,
+        "manager": "Brae",
+        "teamName": "Ogles Outlaws",
+        "score": 133.3,
+        "topStarters": [
+          {
+            "id": "3294",
+            "name": "Dak Prescott",
+            "points": 35.9
+          },
+          {
+            "id": "7588",
+            "name": "Javonte Williams",
+            "points": 24.1
+          },
+          {
+            "id": "5892",
+            "name": "David Montgomery",
+            "points": 15.4
+          },
+          {
+            "id": "11786",
+            "name": "Cam Little",
+            "points": 13
+          }
+        ],
+        "topBench": [
+          {
+            "id": "4147",
+            "name": "Samaje Perine",
+            "points": 13.7
+          },
+          {
+            "id": "9480",
+            "name": "Brenton Strange",
+            "points": 4.6
+          }
+        ]
+      },
+      "tied": false,
+      "winner": "Brae",
+      "loser": "Parker",
+      "margin": 63.64,
+      "headline": "Brae Gives Parker a Thorough Ogles Outlawing",
+      "story": "Brae’s Ogles Outlaws overwhelmed Parker’s My BallDak hurts, 133.3-69.66, winning by 63.64 points. It was the second-largest margin of Week 11 and the only result that came close to matching Evan’s full-scale scoreboard fireworks. Brae improved to 2-9, while Parker moved to 5-6 and absorbed the week’s lowest total.\n\nDak Prescott produced a massive 35.9 points for Brae, with Javonte Williams adding 24.1 and David Montgomery 15.4. Cam Little contributed 13. Parker’s top listed starter was Patrick Mahomes at 24.96, followed by Chig Okonkwo at 10.6, Omarion Hampton at 10.3 and Rico Dowdle at 7.4. Parker’s bench included Brock Purdy at 22.2 and Jacory Croskey-Merritt at 15.7, but the final score remained stuck at 69.66. The league’s inaugural champion and resident Public Enemy had no answer for Brae’s largest listed contributors."
+    },
+    {
+      "matchupId": 5,
+      "teamA": {
+        "rosterId": 7,
+        "manager": "Evan",
+        "teamName": "Bonnie Blue 42",
+        "score": 162.38,
+        "topStarters": [
+          {
+            "id": "6786",
+            "name": "CeeDee Lamb",
+            "points": 30.2
+          },
+          {
+            "id": "1466",
+            "name": "Travis Kelce",
+            "points": 25.4
+          },
+          {
+            "id": "13337",
+            "name": "Emmett Johnson",
+            "points": 24.3
+          },
+          {
+            "id": "13269",
+            "name": "Fernando Mendoza",
+            "points": 22.88
+          }
+        ],
+        "topBench": [
+          {
+            "id": "11632",
+            "name": "Malik Nabers",
+            "points": 18.5
+          },
+          {
+            "id": "5947",
+            "name": "Jakobi Meyers",
+            "points": 12.5
+          }
+        ]
+      },
+      "teamB": {
+        "rosterId": 11,
+        "manager": "CJ",
+        "teamName": "cjbroadway23",
+        "score": 95.84,
+        "topStarters": [
+          {
+            "id": "9221",
+            "name": "Jahmyr Gibbs",
+            "points": 27.8
+          },
+          {
+            "id": "11560",
+            "name": "Caleb Williams",
+            "points": 15.34
+          },
+          {
+            "id": "4199",
+            "name": "Aaron Jones Sr.",
+            "points": 11.3
+          },
+          {
+            "id": "7525",
+            "name": "DeVonta Smith",
+            "points": 9.1
+          }
+        ],
+        "topBench": [
+          {
+            "id": "3163",
+            "name": "Jared Goff",
+            "points": 20.36
+          },
+          {
+            "id": "2505",
+            "name": "Darren Waller",
+            "points": 7.2
+          }
+        ]
+      },
+      "tied": false,
+      "winner": "Evan",
+      "loser": "CJ",
+      "margin": 66.54,
+      "headline": "Evan’s Bonnie Blue 42 Turns CJ’s Broadway Into a Blowout",
+      "story": "Evan’s Bonnie Blue 42 delivered the week’s loudest statement, crushing CJ’s cjbroadway23, 162.38-95.84. The 66.54-point margin was the biggest blowout on the schedule, and Evan’s total was also the league high. The win kept the 2023 champion atop the standings at 9-2, while CJ moved to 4-7.\n\nCeeDee Lamb led all listed starters in the matchup with 30.2 points, while Travis Kelce scored 25.4, Emmett Johnson 24.3 and Fernando Mendoza 22.88. CJ had a superb 27.8 from Jahmyr Gibbs, but Caleb Williams added 15.34, Aaron Jones Sr. 11.3 and DeVonta Smith 9.1. Even Evan’s bench had notable production, with Malik Nabers at 18.5 and Jakobi Meyers at 12.5. CJ’s bench leaders were Jared Goff at 20.36 and Darren Waller at 7.2. Bonnie Blue 42 did not merely win; it made the week’s scoreboard look like a typo."
+    },
+    {
+      "matchupId": 2,
+      "teamA": {
+        "rosterId": 8,
+        "manager": "Cooper",
+        "teamName": "Jack MeHoff",
+        "score": 119.26,
+        "topStarters": [
+          {
+            "id": "12527",
+            "name": "Ashton Jeanty",
+            "points": 27.9
+          },
+          {
+            "id": "8137",
+            "name": "George Pickens",
+            "points": 23.8
+          },
+          {
+            "id": "4983",
+            "name": "DJ Moore",
+            "points": 23.1
+          },
+          {
+            "id": "4984",
+            "name": "Josh Allen",
+            "points": 14.16
+          }
+        ],
+        "topBench": [
+          {
+            "id": "8134",
+            "name": "Khalil Shakir",
+            "points": 15.3
+          },
+          {
+            "id": "12540",
+            "name": "Chimere Dike",
+            "points": 13.3
+          }
+        ]
+      },
+      "teamB": {
+        "rosterId": 12,
+        "manager": "Kohlt",
+        "teamName": "kohlt",
+        "score": 95.74,
+        "topStarters": [
+          {
+            "id": "2216",
+            "name": "Mike Evans",
+            "points": 22.9
+          },
+          {
+            "id": "8155",
+            "name": "Breece Hall",
+            "points": 19
+          },
+          {
+            "id": "HOU",
+            "name": "Houston Texans",
+            "points": 15
+          },
+          {
+            "id": "7523",
+            "name": "Trevor Lawrence",
+            "points": 14.74
+          }
+        ],
+        "topBench": [
+          {
+            "id": "7526",
+            "name": "Jaylen Waddle",
+            "points": 9.1
+          },
+          {
+            "id": "4037",
+            "name": "Chris Godwin Jr.",
+            "points": 4.3
+          }
+        ]
+      },
+      "tied": false,
+      "winner": "Cooper",
+      "loser": "Kohlt",
+      "margin": 23.52,
+      "headline": "Cooper Gets the Pickens, Jeanty and Moore Show",
+      "story": "Cooper’s Jack MeHoff defeated Kohlt’s kohlt, 119.26-95.74, by 23.52 points. The win moved Cooper to 4-7, while Kohlt dropped to 3-8. Cooper, the 2022 champion, got enough from his leading starters to keep this one comfortably out of reach without needing a last-gasp finish.\n\nAshton Jeanty led Cooper with 27.9 points, George Pickens scored 23.8 and DJ Moore added 23.1. Josh Allen supplied 14.16. Kohlt’s Mike Evans paced his side with 22.9 points, followed by Breece Hall at 19, the Houston Texans defense at 15 and Trevor Lawrence at 14.74. Cooper’s listed bench leaders, Khalil Shakir and Chimere Dike, scored 15.3 and 13.3. Kohlt had 9.1 from Jaylen Waddle and 4.3 from Chris Godwin Jr. on the bench. The names supplied most of the headline, and the numbers supplied Cooper with the win."
+    }
+  ]
+}
