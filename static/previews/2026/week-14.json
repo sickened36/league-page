@@ -1,0 +1,204 @@
+{
+  "leagueId": "1389689189200592896",
+  "leagueName": "Fantasy Foosball Year 8",
+  "season": 2026,
+  "week": 14,
+  "throughWeek": 13,
+  "generatedAt": "2026-12-09T01:20:32.716Z",
+  "model": "gpt-5.6-luna",
+  "title": "Fantasy Foosball Weekly: Year 8, 2026 Week 14 Preview",
+  "subtitle": "Six playoff spots are in play, with several modeled chances hinging sharply on this week’s results.",
+  "playoffModel": {
+    "simulations": 8000,
+    "playoffTeams": 6,
+    "description": "Seeded Monte Carlo estimate using current record, scoring strength and remaining Sleeper schedule."
+  },
+  "matchups": [
+    {
+      "matchupId": 4,
+      "teamA": {
+        "manager": "Payton",
+        "teamName": "I ♥️ Big Tet-Tees",
+        "rank": 3,
+        "record": "9-4",
+        "pointsFor": 1717.58,
+        "pointsPerGame": 132.12,
+        "playoffOdds": 100,
+        "playoffOddsWithWin": 100,
+        "playoffOddsWithLoss": 100,
+        "playoffOddsSwing": 0,
+        "leagueLore": "Two-time champion (2020, 2021)."
+      },
+      "teamB": {
+        "manager": "Parker",
+        "teamName": "My BallDak hurts",
+        "rank": 7,
+        "record": "6-7",
+        "pointsFor": 1579.82,
+        "pointsPerGame": 121.52,
+        "playoffOdds": 34.5,
+        "playoffOddsWithWin": 79.2,
+        "playoffOddsWithLoss": 9.8,
+        "playoffOddsSwing": 69.4,
+        "leagueLore": "2019 inaugural champion. League Public Enemy. Nickname: King of Dogshit Trades."
+      },
+      "headline": "Payton’s certainty meets Parker’s playoff swing",
+      "paragraph": "Payton’s I ♥️ Big Tet-Tees enters Week 14 ranked third at 9-4, and the model gives the two-time champion a 100% playoff chance regardless of the result. Parker’s My BallDak hurts, ranked seventh at 6-7, faces a far more consequential outcome: its current modeled playoff chance is 34.5%, rising to 79.2% with a win and falling to 9.8% with a loss. That 69.4-point swing makes this a major opportunity for Parker, while Payton’s outlook remains unchanged."
+    },
+    {
+      "matchupId": 2,
+      "teamA": {
+        "manager": "Andy",
+        "teamName": "Long dong silvers",
+        "rank": 2,
+        "record": "10-3",
+        "pointsFor": 1516.32,
+        "pointsPerGame": 116.64,
+        "playoffOdds": 100,
+        "playoffOddsWithWin": 100,
+        "playoffOddsWithLoss": 100,
+        "playoffOddsSwing": 0,
+        "leagueLore": ""
+      },
+      "teamB": {
+        "manager": "Evan",
+        "teamName": "Bonnie Blue 42",
+        "rank": 1,
+        "record": "10-3",
+        "pointsFor": 1746.64,
+        "pointsPerGame": 134.36,
+        "playoffOdds": 100,
+        "playoffOddsWithWin": 100,
+        "playoffOddsWithLoss": 100,
+        "playoffOddsSwing": 0,
+        "leagueLore": "2023 champion."
+      },
+      "headline": "A top-two clash without playoff uncertainty",
+      "paragraph": "Andy’s Long dong silvers and Evan’s Bonnie Blue 42 meet as the league’s second- and first-ranked teams, respectively, both carrying 10-3 records. Andy’s team has scored 1,516.32 points, while Evan’s leads the matchup at 1,746.64, but the playoff model leaves no uncertainty for either manager: both currently have a 100% modeled playoff chance. A win or loss changes neither figure, with each team remaining at 100% in both scenarios. Evan also brings the 2023 championship to this top-tier meeting."
+    },
+    {
+      "matchupId": 6,
+      "teamA": {
+        "manager": "Kane",
+        "teamName": "Blueballs",
+        "rank": 5,
+        "record": "7-6",
+        "pointsFor": 1508.96,
+        "pointsPerGame": 116.07,
+        "playoffOdds": 90.1,
+        "playoffOddsWithWin": 100,
+        "playoffOddsWithLoss": 72,
+        "playoffOddsSwing": 28,
+        "leagueLore": ""
+      },
+      "teamB": {
+        "manager": "Joey",
+        "teamName": "Off Constantly",
+        "rank": 9,
+        "record": "5-8",
+        "pointsFor": 1352.16,
+        "pointsPerGame": 104.01,
+        "playoffOdds": 0,
+        "playoffOddsWithWin": 0,
+        "playoffOddsWithLoss": 0,
+        "playoffOddsSwing": 0,
+        "leagueLore": "2024 champion."
+      },
+      "headline": "Kane can lock in what Joey cannot reach",
+      "paragraph": "Kane’s Blueballs, ranked fifth at 7-6, has a 90.1% modeled playoff chance entering Week 14. A win lifts that figure to 100%, while a loss drops it to 72%, creating a 28-point swing around an already favorable position. Joey’s ninth-ranked Off Constantly sits at 5-8 with a modeled playoff chance of 0%; the model keeps it at 0% whether Joey wins or loses. Kane therefore has the meaningful playoff movement in this matchup, while Joey’s model outlook remains fixed."
+    },
+    {
+      "matchupId": 1,
+      "teamA": {
+        "manager": "Kade",
+        "teamName": "CheesusJesus",
+        "rank": 8,
+        "record": "6-7",
+        "pointsFor": 1375.02,
+        "pointsPerGame": 105.77,
+        "playoffOdds": 4.8,
+        "playoffOddsWithWin": 16.1,
+        "playoffOddsWithLoss": 0,
+        "playoffOddsSwing": 16.1,
+        "leagueLore": ""
+      },
+      "teamB": {
+        "manager": "Alex",
+        "teamName": "I love big TD’s",
+        "rank": 4,
+        "record": "8-5",
+        "pointsFor": 1592.52,
+        "pointsPerGame": 122.5,
+        "playoffOdds": 100,
+        "playoffOddsWithWin": 100,
+        "playoffOddsWithLoss": 100,
+        "playoffOddsSwing": 0,
+        "leagueLore": "2025 champion."
+      },
+      "headline": "Kade needs a win; Alex already has certainty",
+      "paragraph": "Kade’s CheesusJesus is eighth at 6-7 and enters with just a 4.8% modeled playoff chance. A win raises that number to 16.1%, while a loss brings it to 0%, producing a 16.1-point swing and leaving little room for error. Alex’s I love big TD’s, ranked fourth at 8-5, has a 100% modeled playoff chance in every listed scenario. The matchup’s playoff stakes are therefore concentrated on Kade, while Alex’s position remains secure according to the model."
+    },
+    {
+      "matchupId": 5,
+      "teamA": {
+        "manager": "Cooper",
+        "teamName": "Jack MeHoff",
+        "rank": 11,
+        "record": "4-9",
+        "pointsFor": 1294.94,
+        "pointsPerGame": 99.61,
+        "playoffOdds": 0,
+        "playoffOddsWithWin": 0,
+        "playoffOddsWithLoss": 0,
+        "playoffOddsSwing": 0,
+        "leagueLore": "2022 champion."
+      },
+      "teamB": {
+        "manager": "CJ",
+        "teamName": "cjbroadway23",
+        "rank": 6,
+        "record": "6-7",
+        "pointsFor": 1585.82,
+        "pointsPerGame": 121.99,
+        "playoffOdds": 70.5,
+        "playoffOddsWithWin": 87.2,
+        "playoffOddsWithLoss": 18.8,
+        "playoffOddsSwing": 68.4,
+        "leagueLore": ""
+      },
+      "headline": "CJ’s 68.4-point playoff pivot",
+      "paragraph": "CJ’s cjbroadway23 is ranked sixth at 6-7 and carries a 70.5% modeled playoff chance into Week 14. A win increases that figure to 87.2%, but a loss drops it to 18.8%, a 68.4-point swing. Cooper’s Jack MeHoff, ranked 11th at 4-9, has a 0% modeled playoff chance and remains at 0% with either result. Cooper owns the 2022 championship in league lore, but the current playoff movement belongs entirely to CJ’s side of this matchup."
+    },
+    {
+      "matchupId": 3,
+      "teamA": {
+        "manager": "Brae",
+        "teamName": "Ogles Outlaws",
+        "rank": 10,
+        "record": "4-9",
+        "pointsFor": 1423.62,
+        "pointsPerGame": 109.51,
+        "playoffOdds": 0,
+        "playoffOddsWithWin": 0,
+        "playoffOddsWithLoss": 0,
+        "playoffOddsSwing": 0,
+        "leagueLore": ""
+      },
+      "teamB": {
+        "manager": "Kohlt",
+        "teamName": "kohlt",
+        "rank": 12,
+        "record": "3-10",
+        "pointsFor": 1221.5,
+        "pointsPerGame": 93.96,
+        "playoffOdds": 0,
+        "playoffOddsWithWin": 0,
+        "playoffOddsWithLoss": 0,
+        "playoffOddsSwing": 0,
+        "leagueLore": ""
+      },
+      "headline": "A matchup with no modeled playoff movement",
+      "paragraph": "Brae’s Ogles Outlaws and Kohlt’s kohlt meet with both teams outside the current playoff picture. Brae is ranked 10th at 4-9, while Kohlt is 12th at 3-10. The model gives both teams a 0% playoff chance before the matchup, and that figure stays at 0% for each manager whether the result is a win or a loss. With no supplied playoff-odds movement, this Week 14 meeting carries no modeled change to either team’s postseason outlook."
+    }
+  ]
+}
